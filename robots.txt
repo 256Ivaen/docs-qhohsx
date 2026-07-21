@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://archive-2r4qme.privatetalks.online/sitemap.xml
